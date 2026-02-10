@@ -1,0 +1,399 @@
+<!doctype html>
+<html lang="ja">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Sweetopia</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-9ndCyUaIbzAi2FUVXJi0CjmCapSmO7SnpJef0486qhLnuZ2cdeRhO02iuK6FUUVM" crossorigin="anonymous">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+</head>
+
+<body>
+    <header>
+        <nav class="navbar navbar-expand-lg fixed-top">
+            <div class="container">
+                <a class="navbar-brand" href="#">
+                    <img src="images/Growth (1).png" alt="Sweetopia" class="img-fluid" style="max-height: 50px;">
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarMenu"
+                    aria-controls="navbarMenu" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarMenu">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item">
+                            <a class="nav-link active" aria-current="page" href="#">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#about">About</a>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                                aria-expanded="false">
+                                Sweets Menu
+                            </a>
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-item" href="#item-1">Cakes</a></li>
+                                <li><a class="dropdown-item" href="#item-2">Chocolate</a></li>
+                                <li><a class="dropdown-item" href="#item-3">Pudding</a></li>
+                                <li>
+                                    <hr class="dropdown-divider">
+                                </li>
+                                <li><a class="dropdown-item" href="#cta">Contact</a></li>
+                            </ul>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+    <main>
+        <section id="hero">
+            <div class="container-fluid p-0">
+                <div id="carouselExample" class="carousel slide" data-bs-ride="carousel" data-bs-interval="5000">
+                    <div class="carousel-inner">
+                        <div class="carousel-item active">
+                            <!-- ★ここにスライドショー1枚目の画像パスを入れてください (例: images/cake1.jpg) -->
+                            <img src="images/01.jpg" class="d-block w-100" alt="Delicious Sweets">
+                            <div class="carousel-caption d-none d-md-block">
+                                <h2 class="display-4 fw-bold text-white text-shadow">Sweet Moments</h2>
+                                <p class="fs-4 text-white text-shadow">至福のひとときをお届けします</p>
+                            </div>
+                        </div>
+                        <div class="carousel-item">
+                            <!-- ★ここにスライドショー2枚目の画像パスを入れてください -->
+                            <img src="images/02.jpg" class="d-block w-100" alt="Freshly Baked">
+                            <div class="carousel-caption d-none d-md-block">
+                                <h2 class="display-4 fw-bold text-white text-shadow">Freshly Baked</h2>
+                                <p class="fs-4 text-white text-shadow">焼きたての香りとともに</p>
+                            </div>
+                        </div>
+                        <div class="carousel-item">
+                            <!-- ★ここにスライドショー3枚目の画像パスを入れてください -->
+                            <img src="images/03.jpg" class="d-block w-100" alt="Seasonal Ingredients">
+                            <div class="carousel-caption d-none d-md-block">
+                                <h2 class="display-4 fw-bold text-white text-shadow">Seasonal Ingredients</h2>
+                                <p class="fs-4 text-white text-shadow">サクサクのスイーツをふんだんに</p>
+                            </div>
+                        </div>
+                        <div class="carousel-item">
+                            <!-- ★ここにスライドショー4枚目の画像パスを入れてください -->
+                            <img src="images/09.jpg" class="d-block w-100" alt="Delicious Variety">
+                            <div class="carousel-caption d-none d-md-block">
+                                <!-- <h2 class="display-4 fw-bold text-white text-shadow">Delicious Variety</h2> -->
+                                <!-- <p class="fs-4 text-white text-shadow">様々なスイーツをご用意</p> -->
+                            </div>
+                        </div>
+                    </div>
+                    <button class="carousel-control-prev" type="button" data-bs-target="#carouselExample"
+                        data-bs-slide="prev">
+                        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                        <span class="visually-hidden">Previous</span>
+                    </button>
+                    <button class="carousel-control-next" type="button" data-bs-target="#carouselExample"
+                        data-bs-slide="next">
+                        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                        <span class="visually-hidden">Next</span>
+                    </button>
+                </div>
+
+                <!-- サムネイルバー -->
+                <div class="carousel-thumbnails">
+                    <div class="thumbnails-container">
+                        <img src="images/01.jpg" alt="Slide 1" class="thumbnail active" data-bs-slide-to="0">
+                        <img src="images/02.jpg" alt="Slide 2" class="thumbnail" data-bs-slide-to="1">
+                        <img src="images/03.jpg" alt="Slide 3" class="thumbnail" data-bs-slide-to="2">
+                        <img src="images/09.jpg" alt="Slide 4" class="thumbnail" data-bs-slide-to="3">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="about">
+            <div class="container py-5 my-5 text-center">
+                <h2 class="section-title">Concept</h2>
+                <p class="fs-5">手作りの温かみと、厳選された素材。<br>
+                    心ときめくスイーツで、あなたに笑顔を。</p>
+            </div>
+        </section>
+
+        <section id="item-1">
+            <div class="container-fluid p-0 bg-sweets-accent">
+                <div class="row g-0 align-items-center">
+                    <div class="col-sm-8 p-5">
+                        <h2 class="fs-1 section-title text-white">Strawberry Shortcake</h2>
+                        <p class="text-white fs-5">北海道産生クリームと旬の苺を贅沢に使用した、当店自慢のショートケーキです。スポンジの口どけとクリームのコクをお楽しみください。</p>
+                    </div>
+                    <div class="col-sm-4">
+                        <!-- ★ここにショートケーキの画像パスを入れてください -->
+                        <img src="images/08.jpg" alt="Strawberry Shortcake"
+                            class="img-fluid w-100 h-100 object-fit-cover">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="item-2">
+            <div class="container-fluid p-0 bg-sweets-brown">
+                <div class="row g-0 align-items-center">
+                    <div class="col-sm-8 order-sm-last p-5">
+                        <h2 class="fs-1 section-title">Chocolate Cake</h2>
+                        <p class="fs-5">ベルギー産チョコレートをふんだんに使用した濃厚なチョコレートケーキ。ビターな味わいと滑らかな食感が特徴です。</p>
+                    </div>
+                    <div class="col-sm-4 order-sm-first">
+                        <!-- ★ここにチョコレートケーキの画像パスを入れてください -->
+                        <img src="images/06.jpg" alt="Chocolate Cake" class="img-fluid w-100 h-100 object-fit-cover">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="item-3">
+            <div class="container-fluid p-0 bg-sweets-accent">
+                <div class="row g-0 align-items-center">
+                    <div class="col-sm-8 p-5">
+                        <h2 class="fs-1 section-title text-white">Classic Pudding</h2>
+                        <p class="text-white fs-5">昔ながらの固めのプリン。卵の風味とほろ苦いカラメルソースが絶妙なバランスです。</p>
+                    </div>
+                    <div class="col-sm-4">
+                        <!-- ★ここにプリンの画像パスを入れてください -->
+                        <img src="images/07.jpg" alt="Classic Pudding" class="img-fluid w-100 h-100 object-fit-cover">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="map">
+            <div class="container-fluid p-0">
+                <iframe
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d4776.236634400235!2d130.68304772832224!3d32.825274313254084!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3540f417fe5beb03%3A0x7744239b3c24aeb4!2z54aK5pys5biC6IG35qWt6KiT57e044K744Oz44K_44O8!5e1!3m2!1sja!2sjp!4v1766729494360!5m2!1sja!2sjp"
+                    width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+                    referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+        </section>
+
+        <section id="cta">
+            <div class="container space-seco">
+                <div style="max-width: 600px; margin:auto;">
+                    <h2 class="section-title">Contact Us</h2>
+                    <form>
+                        <div class="mb-3">
+                            <label for="exampleInputEmail1" class="form-label">Email address</label>
+                            <input type="email" class="form-control" id="exampleInputEmail1"
+                                aria-describedby="emailHelp">
+                            <div id="emailHelp" class="form-text">We'll never share your email with anyone else.</div>
+                        </div>
+                        <div class="mb-3">
+                            <label for="message" class="form-label">Message</label>
+                            <textarea class="form-control" id="message" rows="3"></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-lg w-100">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <div class="container-fluid py-5 text-center">
+            <div class="py-4">
+                <i class="fa-brands fa-x-twitter fa-2xl mx-2" style="color: var(--secondary-color);"></i>
+                <i class="fa-brands fa-instagram fa-2xl mx-2" style="color: var(--secondary-color);"></i>
+                <i class="fa-brands fa-facebook-f fa-2xl mx-2" style="color: var(--secondary-color);"></i>
+            </div>
+            <p class="mb-0">&copy; 2026 Sweets Paradise. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-geWF76RCwLtnZ8qwWowPQNguL3RmwHVBC9FhGdlKrxdiJJigb/j/68SIy3Te4Bkz"
+        crossorigin="anonymous"></script>
+    <style>
+        /* カラーパレットをルート変数で定義 */
+        :root {
+            --primary-color: #FFB4C1;
+            /* ソフトピンク（アクセント） */
+            --secondary-color: #6B4C3B;
+            /* チョコブラウン（主要） */
+            --accent-color: #F7E9D7;
+            /* クリーム系背景 */
+            --cream: #FFF7F2;
+            --text-color: #3a2c2a;
+            /* 暖かいダークテキスト */
+        }
+
+        body {
+            background: var(--accent-color);
+            color: var(--text-color);
+        }
+
+        /* ナビ */
+        .navbar {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(6px);
+            border-bottom: 1px solid rgba(0, 0, 0, 0.04);
+        }
+
+        .navbar .nav-link {
+            color: var(--text-color);
+        }
+
+        .navbar .nav-link.active,
+        .navbar .nav-link:hover {
+            color: var(--secondary-color);
+            font-weight: 600;
+        }
+
+        /* セクション見出し */
+        .section-title {
+            color: var(--secondary-color);
+            font-weight: 700;
+            margin-bottom: 1rem;
+        }
+
+        /* アクセント背景（淡いピンク系） */
+        .bg-sweets-accent {
+            background: linear-gradient(135deg, var(--primary-color) 0%, #FFD9E0 100%);
+            color: #fff;
+        }
+
+        /* チョコ系セクション */
+        .bg-sweets-brown {
+            background: linear-gradient(135deg, #6B4C3B 0%, #8B5E4E 100%);
+            color: #fff;
+        }
+
+        /* CTA エリア調整 */
+        #cta .container {
+            background: var(--cream);
+            border-radius: 12px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.06);
+        }
+
+        /* ボタン */
+        .btn-primary {
+            background: var(--secondary-color);
+            border-color: var(--secondary-color);
+        }
+
+        .btn-primary:hover {
+            background: #53392b;
+            border-color: #53392b;
+        }
+
+        /* フッター */
+        footer {
+            color: var(--text-color);
+            background: transparent;
+        }
+
+        footer p {
+            color: rgba(58, 44, 42, 0.8);
+        }
+
+        /* キャプションと影 */
+        .text-shadow,
+        .carousel-caption h2,
+        .carousel-caption p {
+            text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.6);
+        }
+
+        /* 画像フィット */
+        .object-fit-cover {
+            object-fit: cover;
+        }
+
+        /* サムネイルバー */
+        .carousel-thumbnails {
+            background: var(--cream);
+            padding: 15px 0;
+            border-top: 2px solid rgba(107, 76, 59, 0.1);
+        }
+
+        .thumbnails-container {
+            display: flex;
+            gap: 12px;
+            justify-content: center;
+            flex-wrap: wrap;
+            max-width: 90%;
+            margin: 0 auto;
+        }
+
+        .thumbnail {
+            width: 80px;
+            height: 80px;
+            object-fit: cover;
+            border: 3px solid transparent;
+            border-radius: 6px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            opacity: 0.7;
+        }
+
+        .thumbnail:hover {
+            opacity: 1;
+            transform: scale(1.05);
+        }
+
+        .thumbnail.active {
+            border-color: var(--secondary-color);
+            opacity: 1;
+            box-shadow: 0 4px 8px rgba(107, 76, 59, 0.3);
+        }
+
+        /* レスポンシブ対応 */
+        @media (max-width: 768px) {
+            .thumbnail {
+                width: 60px;
+                height: 60px;
+            }
+
+            .thumbnails-container {
+                gap: 8px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .thumbnail {
+                width: 50px;
+                height: 50px;
+            }
+
+            .thumbnails-container {
+                gap: 6px;
+            }
+
+            .carousel-thumbnails {
+                padding: 10px 0;
+            }
+        }
+    </style>
+
+    <script>
+        // サムネイルクリック時のメインスライド切り替え
+        document.querySelectorAll('.thumbnail').forEach(thumb => {
+            thumb.addEventListener('click', function () {
+                const slideIndex = this.getAttribute('data-bs-slide-to');
+                const carousel = new bootstrap.Carousel(document.getElementById('carouselExample'));
+                carousel.to(slideIndex);
+
+                // アクティブサムネイルの更新
+                document.querySelectorAll('.thumbnail').forEach(t => t.classList.remove('active'));
+                this.classList.add('active');
+            });
+        });
+
+        // メインスライド変更時にサムネイルも更新
+        document.getElementById('carouselExample').addEventListener('slide.bs.carousel', function (e) {
+            document.querySelectorAll('.thumbnail').forEach(t => t.classList.remove('active'));
+            document.querySelector(`.thumbnail[data-bs-slide-to="${e.to}"]`).classList.add('active');
+        });
+    </script>
+</body>
+
+</html>

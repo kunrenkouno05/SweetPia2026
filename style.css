@@ -1,0 +1,351 @@
+:root {
+    --primary-color: #ff9aa2;
+    /* Accent Pink */
+    --secondary-color: #fbc02d;
+    /* Main Yellow (Sweets Yellow) */
+    --accent-color: #ffb7b2;
+    /* Pastel Pink */
+    --text-color: #4a3b32;
+    /* Dark Brown */
+    --bg-color: #4a3b32;
+    /* Base White */
+    --white: #ffffff;
+}
+
+body {
+    font-family: "Noto Sans JP", sans-serif;
+    color: var(--text-color);
+    background-color: var(--bg-color);
+    font-weight: 500;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    color: var(--text-color);
+    font-weight: 700;
+}
+
+.navbar {
+    background-color: var(--white) !important;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+/* モバイルメニュー（collapse） */
+.navbar-collapse {
+    background-color: var(--white);
+}
+
+@media (max-width: 991.98px) {
+    .navbar-collapse {
+        padding: 1rem;
+        border-top: 1px solid rgba(0, 0, 0, 0.08);
+        margin-top: 0.5rem;
+        border-radius: 0 0 12px 12px;
+        box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+    }
+
+    .navbar-collapse .nav-link {
+        padding: 0.75rem 0.5rem;
+        font-size: 1.05rem;
+        border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+    }
+
+    .navbar-collapse .dropdown-menu {
+        border: none;
+        box-shadow: none;
+        padding-left: 1rem;
+        background-color: transparent;
+    }
+
+    .navbar-collapse .dropdown-item {
+        padding: 0.5rem 1rem;
+        color: var(--text-color);
+    }
+
+    .navbar-collapse .dropdown-item:hover {
+        background-color: rgba(255, 180, 193, 0.15);
+    }
+}
+
+.navbar-brand {
+    color: var(--white) !important;
+    font-weight: bold;
+    font-size: 1.5rem;
+}
+
+.nav-link {
+    color: var(--text-color) !important;
+}
+
+.nav-link.active {
+    color: var(--secondary-color) !important;
+    font-weight: bold;
+}
+
+/* Hero Section */
+.carousel-item img {
+    object-fit: cover;
+    height: 600px;
+    filter: brightness(0.9);
+}
+
+@media (min-width: 992px) {
+    .carousel-item img {
+        height: 100vh;
+    }
+}
+
+/* Section Styling */
+section {
+    padding: 60px 0;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 40px;
+    color: var(--secondary-color);
+    font-size: 2.5rem;
+    position: relative;
+}
+
+.section-title::after {
+    content: '';
+    display: block;
+    width: 60px;
+    height: 3px;
+    background-color: var(--secondary-color);
+    margin: 10px auto 0;
+}
+
+/* Buttons */
+.btn-primary {
+    background-color: var(--secondary-color);
+    border-color: var(--secondary-color);
+    color: var(--white);
+    border-radius: 20px;
+    padding: 10px 30px;
+}
+
+.btn-primary:hover {
+    background-color: var(--primary-color);
+    border-color: var(--primary-color);
+}
+
+/* Footer */
+footer {
+    background-color: var(--text-color) !important;
+    color: var(--white) !important;
+}
+
+.text-bg-dark {
+    background-color: var(--white) !important;
+    color: var(--text-color) !important;
+}
+
+.bg-sweets-accent {
+    background-color: var(--primary-color);
+    color: var(--white);
+}
+
+.bg-sweets-brown {
+    background-color: var(--text-color);
+    color: var(--white);
+}
+
+.bg-sweets-brown .section-title {
+    color: var(--white);
+}
+
+.bg-sweets-brown .section-title::after {
+    background-color: var(--white);
+}
+
+/* Utility Spacing */
+.space-prim {
+    padding: 80px 0;
+}
+
+.space-seco {
+    padding: 100px 0;
+}
+
+/* ==========================================
+   Responsive Design
+   ========================================== */
+
+/* タブレット (768px以下) */
+@media (max-width: 768px) {
+
+
+    /* カルーセル */
+    .carousel-item img {
+        height: 400px;
+    }
+
+    .carousel-caption h2 {
+        font-size: 1.5rem;
+    }
+
+    .carousel-caption p {
+        font-size: 1rem;
+    }
+
+    /* サムネイル */
+    .thumbnail {
+        width: 60px;
+        height: 60px;
+    }
+
+    /* セクション */
+    section {
+        padding: 40px 0;
+    }
+
+    .section-title {
+        font-size: 1.8rem;
+    }
+
+    /* 商品セクション - 縦積みレイアウト */
+    #item-1 .row,
+    #item-2 .row,
+    #item-3 .row {
+        flex-direction: column;
+    }
+
+    #item-1 .col-sm-8,
+    #item-2 .col-sm-8,
+    #item-3 .col-sm-8 {
+        order: 2;
+        padding: 2rem !important;
+    }
+
+    #item-1 .col-sm-4,
+    #item-2 .col-sm-4,
+    #item-3 .col-sm-4 {
+        order: 1;
+    }
+
+    #item-1 .col-sm-4 img,
+    #item-2 .col-sm-4 img,
+    #item-3 .col-sm-4 img {
+        height: 250px;
+        width: 100%;
+    }
+
+    /* マップ */
+    #map iframe {
+        height: 300px;
+    }
+
+    /* コンタクトフォーム */
+    .space-seco {
+        padding: 60px 0;
+    }
+}
+
+/* スマートフォン (480px以下) */
+@media (max-width: 480px) {
+
+    /* カルーセル */
+    .carousel-item img {
+        height: 300px;
+    }
+
+    .carousel-caption {
+        padding: 0.5rem;
+    }
+
+    .carousel-caption h2 {
+        font-size: 1.2rem;
+    }
+
+    .carousel-caption p {
+        font-size: 0.85rem;
+    }
+
+    /* サムネイル */
+    .thumbnail {
+        width: 50px;
+        height: 50px;
+    }
+
+    .thumbnails-container {
+        gap: 8px;
+    }
+
+    /* セクション */
+    section {
+        padding: 30px 0;
+    }
+
+    .section-title {
+        font-size: 1.5rem;
+        margin-bottom: 1.5rem;
+    }
+
+    .section-title::after {
+        width: 40px;
+    }
+
+    /* 商品セクション */
+    #item-1 .col-sm-8,
+    #item-2 .col-sm-8,
+    #item-3 .col-sm-8 {
+        padding: 1.5rem !important;
+    }
+
+    #item-1 h2,
+    #item-2 h2,
+    #item-3 h2 {
+        font-size: 1.3rem;
+    }
+
+    #item-1 p,
+    #item-2 p,
+    #item-3 p {
+        font-size: 0.9rem;
+    }
+
+    #item-1 .col-sm-4 img,
+    #item-2 .col-sm-4 img,
+    #item-3 .col-sm-4 img {
+        height: 200px;
+    }
+
+    /* マップ */
+    #map iframe {
+        height: 250px;
+    }
+
+    /* コンタクトフォーム */
+    .space-seco {
+        padding: 40px 0;
+    }
+
+    #cta .container {
+        padding: 1.5rem !important;
+    }
+
+    /* フッター */
+    footer {
+        padding: 2rem 0 !important;
+    }
+
+    footer .py-4 {
+        padding: 1rem 0 !important;
+    }
+}
+
+/* コンセプトセクション中央揃え */
+#about {
+    text-align: center;
+}
+
+#about p {
+    max-width: 600px;
+    margin: 0 auto;
+}
