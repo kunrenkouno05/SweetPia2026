@@ -1,21 +1,28 @@
+/* ==========================================
+   Sweetopia - スイーツ店 スタイル
+   ========================================== */
+
+/* カラーパレット */
 :root {
-    --primary-color: #ff9aa2;
-    /* Accent Pink */
-    --secondary-color: #fbc02d;
-    /* Main Yellow (Sweets Yellow) */
-    --accent-color: #ffb7b2;
-    /* Pastel Pink */
-    --text-color: #4a3b32;
-    /* Dark Brown */
-    --bg-color: #4a3b32;
-    /* Base White */
+    --primary-color: #FFB4C1;
+    /* ソフトピンク（アクセント） */
+    --secondary-color: #6B4C3B;
+    /* チョコブラウン（主要） */
+    --accent-color: #F7E9D7;
+    /* クリーム系背景 */
+    --cream: #FFF7F2;
+    --text-color: #3a2c2a;
+    /* 暖かいダークテキスト */
     --white: #ffffff;
 }
 
+/* ==========================================
+   ベース
+   ========================================== */
 body {
     font-family: "Noto Sans JP", sans-serif;
+    background: var(--accent-color);
     color: var(--text-color);
-    background-color: var(--bg-color);
     font-weight: 500;
 }
 
@@ -29,9 +36,38 @@ h6 {
     font-weight: 700;
 }
 
+/* ==========================================
+   ナビゲーション
+   ========================================== */
 .navbar {
-    background-color: var(--white) !important;
-    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+    background: color-mix(in srgb, var(--white), transparent 5%);
+    backdrop-filter: blur(6px);
+    border-bottom: 1px solid color-mix(in srgb, var(--text-color), transparent 96%);
+    box-shadow: 0 2px 4px color-mix(in srgb, var(--text-color), transparent 95%);
+}
+
+.navbar-brand {
+    font-weight: bold;
+    font-size: 1.5rem;
+}
+
+.navbar .nav-link {
+    color: var(--text-color);
+}
+
+.navbar .nav-link.active,
+.navbar .nav-link:hover {
+    color: var(--secondary-color);
+    font-weight: 600;
+}
+
+.nav-link {
+    color: var(--text-color) !important;
+}
+
+.nav-link.active {
+    color: var(--secondary-color) !important;
+    font-weight: bold;
 }
 
 /* モバイルメニュー（collapse） */
@@ -42,16 +78,16 @@ h6 {
 @media (max-width: 991.98px) {
     .navbar-collapse {
         padding: 1rem;
-        border-top: 1px solid rgba(0, 0, 0, 0.08);
+        border-top: 1px solid color-mix(in srgb, var(--text-color), transparent 92%);
         margin-top: 0.5rem;
         border-radius: 0 0 12px 12px;
-        box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+        box-shadow: 0 8px 20px color-mix(in srgb, var(--text-color), transparent 90%);
     }
 
     .navbar-collapse .nav-link {
         padding: 0.75rem 0.5rem;
         font-size: 1.05rem;
-        border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+        border-bottom: 1px solid color-mix(in srgb, var(--text-color), transparent 95%);
     }
 
     .navbar-collapse .dropdown-menu {
@@ -67,26 +103,13 @@ h6 {
     }
 
     .navbar-collapse .dropdown-item:hover {
-        background-color: rgba(255, 180, 193, 0.15);
+        background-color: color-mix(in srgb, var(--primary-color), transparent 85%);
     }
 }
 
-.navbar-brand {
-    color: var(--white) !important;
-    font-weight: bold;
-    font-size: 1.5rem;
-}
-
-.nav-link {
-    color: var(--text-color) !important;
-}
-
-.nav-link.active {
-    color: var(--secondary-color) !important;
-    font-weight: bold;
-}
-
-/* Hero Section */
+/* ==========================================
+   ヒーローセクション（カルーセル）
+   ========================================== */
 .carousel-item img {
     object-fit: cover;
     height: 600px;
@@ -99,7 +122,54 @@ h6 {
     }
 }
 
-/* Section Styling */
+/* キャプション */
+.text-shadow,
+.carousel-caption h2,
+.carousel-caption p {
+    text-shadow: 2px 2px 6px color-mix(in srgb, var(--text-color), transparent 40%);
+}
+
+/* サムネイルバー */
+.carousel-thumbnails {
+    background: var(--cream);
+    padding: 15px 0;
+    border-top: 2px solid color-mix(in srgb, var(--secondary-color), transparent 90%);
+}
+
+.thumbnails-container {
+    display: flex;
+    gap: 12px;
+    justify-content: center;
+    flex-wrap: wrap;
+    max-width: 90%;
+    margin: 0 auto;
+}
+
+.thumbnail {
+    width: 80px;
+    height: 80px;
+    object-fit: cover;
+    border: 3px solid transparent;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    opacity: 0.7;
+}
+
+.thumbnail:hover {
+    opacity: 1;
+    transform: scale(1.05);
+}
+
+.thumbnail.active {
+    border-color: var(--secondary-color);
+    opacity: 1;
+    box-shadow: 0 4px 8px color-mix(in srgb, var(--secondary-color), transparent 70%);
+}
+
+/* ==========================================
+   セクション共通
+   ========================================== */
 section {
     padding: 60px 0;
 }
@@ -109,6 +179,7 @@ section {
     margin-bottom: 40px;
     color: var(--secondary-color);
     font-size: 2.5rem;
+    font-weight: 700;
     position: relative;
 }
 
@@ -121,39 +192,24 @@ section {
     margin: 10px auto 0;
 }
 
-/* Buttons */
-.btn-primary {
-    background-color: var(--secondary-color);
-    border-color: var(--secondary-color);
-    color: var(--white);
-    border-radius: 20px;
-    padding: 10px 30px;
+/* 画像フィット */
+.object-fit-cover {
+    object-fit: cover;
 }
 
-.btn-primary:hover {
-    background-color: var(--primary-color);
-    border-color: var(--primary-color);
-}
-
-/* Footer */
-footer {
-    background-color: var(--text-color) !important;
-    color: var(--white) !important;
-}
-
-.text-bg-dark {
-    background-color: var(--white) !important;
-    color: var(--text-color) !important;
-}
-
+/* ==========================================
+   背景バリエーション
+   ========================================== */
+/* アクセント背景（淡いピンク系） */
 .bg-sweets-accent {
-    background-color: var(--primary-color);
-    color: var(--white);
+    background: linear-gradient(135deg, var(--primary-color) 0%, #FFD9E0 100%);
+    color: #fff;
 }
 
+/* チョコ系セクション */
 .bg-sweets-brown {
-    background-color: var(--text-color);
-    color: var(--white);
+    background: linear-gradient(135deg, #6B4C3B 0%, #8B5E4E 100%);
+    color: #fff;
 }
 
 .bg-sweets-brown .section-title {
@@ -164,7 +220,63 @@ footer {
     background-color: var(--white);
 }
 
-/* Utility Spacing */
+/* ==========================================
+   コンセプトセクション
+   ========================================== */
+#about {
+    text-align: center;
+}
+
+#about p {
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+/* ==========================================
+   CTAエリア（お問い合わせ）
+   ========================================== */
+#cta .container {
+    background: var(--cream);
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.06);
+}
+
+/* ==========================================
+   ボタン
+   ========================================== */
+.btn-primary {
+    background: var(--secondary-color);
+    border-color: var(--secondary-color);
+    color: var(--white);
+    border-radius: 20px;
+    padding: 10px 30px;
+}
+
+.btn-primary:hover {
+    background: #53392b;
+    border-color: #53392b;
+}
+
+/* ==========================================
+   フッター
+   ========================================== */
+footer {
+    background-color: var(--text-color) !important;
+    color: var(--white) !important;
+}
+
+footer p {
+    color: color-mix(in srgb, var(--white), transparent 20%);
+}
+
+.text-bg-dark {
+    background-color: var(--white) !important;
+    color: var(--text-color) !important;
+}
+
+/* ==========================================
+   ユーティリティ
+   ========================================== */
 .space-prim {
     padding: 80px 0;
 }
@@ -174,12 +286,11 @@ footer {
 }
 
 /* ==========================================
-   Responsive Design
+   レスポンシブデザイン
    ========================================== */
 
 /* タブレット (768px以下) */
 @media (max-width: 768px) {
-
 
     /* カルーセル */
     .carousel-item img {
@@ -198,6 +309,10 @@ footer {
     .thumbnail {
         width: 60px;
         height: 60px;
+    }
+
+    .thumbnails-container {
+        gap: 8px;
     }
 
     /* セクション */
@@ -274,7 +389,11 @@ footer {
     }
 
     .thumbnails-container {
-        gap: 8px;
+        gap: 6px;
+    }
+
+    .carousel-thumbnails {
+        padding: 10px 0;
     }
 
     /* セクション */
@@ -338,14 +457,4 @@ footer {
     footer .py-4 {
         padding: 1rem 0 !important;
     }
-}
-
-/* コンセプトセクション中央揃え */
-#about {
-    text-align: center;
-}
-
-#about p {
-    max-width: 600px;
-    margin: 0 auto;
 }

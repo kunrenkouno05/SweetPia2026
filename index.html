@@ -159,7 +159,7 @@
                 <div class="row g-0 align-items-center">
                     <div class="col-sm-8 p-5">
                         <h2 class="fs-1 section-title text-white">Classic Pudding</h2>
-                        <p class="text-white fs-5">昔ながらの固めのプリン。卵の風味とほろ苦いカラメルソースが絶妙なバランスです。</p>
+                        <p class="text-white fs-5">昔ながらの固めのプリン。卵の風味とほろ苦いカラメルソースが絶妙なバランスです、特性のカラメルソースをかけてお召し上がりください。</p>
                     </div>
                     <div class="col-sm-4">
                         <!-- ★ここにプリンの画像パスを入れてください -->
@@ -181,198 +181,69 @@
         <section id="cta">
             <div class="container space-seco">
                 <div style="max-width: 600px; margin:auto;">
-                    <h2 class="section-title">Contact Us</h2>
+                    <h2 class="section-title">お問い合わせ</h2>
                     <form>
                         <div class="mb-3">
-                            <label for="exampleInputEmail1" class="form-label">Email address</label>
+                            <label for="exampleInputEmail1" class="form-label">メールアドレス</label>
                             <input type="email" class="form-control" id="exampleInputEmail1"
                                 aria-describedby="emailHelp">
-                            <div id="emailHelp" class="form-text">We'll never share your email with anyone else.</div>
+                            <div id="emailHelp" class="form-text">ご入力いただいたメールアドレスは第三者に共有されることはありません。</div>
                         </div>
                         <div class="mb-3">
-                            <label for="message" class="form-label">Message</label>
+                            <label for="message" class="form-label">メッセージ</label>
                             <textarea class="form-control" id="message" rows="3"></textarea>
                         </div>
-                        <button type="submit" class="btn btn-primary btn-lg w-100">Send Message</button>
+                        <button type="submit" class="btn btn-primary btn-lg w-100">送信する</button>
                     </form>
                 </div>
             </div>
         </section>
     </main>
     <footer>
-        <div class="container-fluid py-5 text-center">
-            <div class="py-4">
-                <i class="fa-brands fa-x-twitter fa-2xl mx-2" style="color: var(--secondary-color);"></i>
-                <i class="fa-brands fa-instagram fa-2xl mx-2" style="color: var(--secondary-color);"></i>
-                <i class="fa-brands fa-facebook-f fa-2xl mx-2" style="color: var(--secondary-color);"></i>
+        <div class="container py-5">
+            <div class="row g-4">
+                <!-- 店舗情報 -->
+                <div class="col-md-4">
+                    <h5 class="fw-bold mb-3">Sweetopia</h5>
+                    <p class="mb-1">〒860-0844</p>
+                    <p class="mb-1">熊本県熊本市中央区水道町1-2-3</p>
+                    <p class="mb-1">TEL: 096-000-0000</p>
+                    <p class="mb-0">MAIL: info@sweetopia.jp</p>
+                </div>
+                <!-- 営業時間 -->
+                <div class="col-md-4">
+                    <h5 class="fw-bold mb-3">営業時間</h5>
+                    <p class="mb-1">平日: 10:00 〜 19:00</p>
+                    <p class="mb-1">土日祝: 9:00 〜 20:00</p>
+                    <p class="mb-0">定休日: 毎週水曜日</p>
+                </div>
+                <!-- リンク・SNS -->
+                <div class="col-md-4 text-md-end">
+                    <h5 class="fw-bold mb-3">Follow Us</h5>
+                    <div class="mb-3">
+                        <a href="#" class="me-3"><i class="fa-brands fa-x-twitter fa-xl"
+                                style="color: var(--secondary-color);"></i></a>
+                        <a href="#" class="me-3"><i class="fa-brands fa-instagram fa-xl"
+                                style="color: var(--secondary-color);"></i></a>
+                        <a href="#"><i class="fa-brands fa-facebook-f fa-xl"
+                                style="color: var(--secondary-color);"></i></a>
+                    </div>
+                    <ul class="list-unstyled mb-0">
+                        <li><a href="#" class="text-decoration-none" style="color: inherit;">プライバシーポリシー</a></li>
+                        <li><a href="#" class="text-decoration-none" style="color: inherit;">特定商取引法に基づく表記</a></li>
+                    </ul>
+                </div>
             </div>
-            <p class="mb-0">&copy; 2026 Sweets Paradise. All Rights Reserved.</p>
+            <hr class="my-4" style="border-color: rgba(255,255,255,0.2);">
+            <p class="text-center mb-0">&copy; 2026 Sweetopia. All Rights Reserved.</p>
         </div>
     </footer>
 
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"
         integrity="sha384-geWF76RCwLtnZ8qwWowPQNguL3RmwHVBC9FhGdlKrxdiJJigb/j/68SIy3Te4Bkz"
         crossorigin="anonymous"></script>
-    <style>
-        /* カラーパレットをルート変数で定義 */
-        :root {
-            --primary-color: #FFB4C1;
-            /* ソフトピンク（アクセント） */
-            --secondary-color: #6B4C3B;
-            /* チョコブラウン（主要） */
-            --accent-color: #F7E9D7;
-            /* クリーム系背景 */
-            --cream: #FFF7F2;
-            --text-color: #3a2c2a;
-            /* 暖かいダークテキスト */
-        }
 
-        body {
-            background: var(--accent-color);
-            color: var(--text-color);
-        }
 
-        /* ナビ */
-        .navbar {
-            background: rgba(255, 255, 255, 0.95);
-            backdrop-filter: blur(6px);
-            border-bottom: 1px solid rgba(0, 0, 0, 0.04);
-        }
-
-        .navbar .nav-link {
-            color: var(--text-color);
-        }
-
-        .navbar .nav-link.active,
-        .navbar .nav-link:hover {
-            color: var(--secondary-color);
-            font-weight: 600;
-        }
-
-        /* セクション見出し */
-        .section-title {
-            color: var(--secondary-color);
-            font-weight: 700;
-            margin-bottom: 1rem;
-        }
-
-        /* アクセント背景（淡いピンク系） */
-        .bg-sweets-accent {
-            background: linear-gradient(135deg, var(--primary-color) 0%, #FFD9E0 100%);
-            color: #fff;
-        }
-
-        /* チョコ系セクション */
-        .bg-sweets-brown {
-            background: linear-gradient(135deg, #6B4C3B 0%, #8B5E4E 100%);
-            color: #fff;
-        }
-
-        /* CTA エリア調整 */
-        #cta .container {
-            background: var(--cream);
-            border-radius: 12px;
-            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.06);
-        }
-
-        /* ボタン */
-        .btn-primary {
-            background: var(--secondary-color);
-            border-color: var(--secondary-color);
-        }
-
-        .btn-primary:hover {
-            background: #53392b;
-            border-color: #53392b;
-        }
-
-        /* フッター */
-        footer {
-            color: var(--text-color);
-            background: transparent;
-        }
-
-        footer p {
-            color: rgba(58, 44, 42, 0.8);
-        }
-
-        /* キャプションと影 */
-        .text-shadow,
-        .carousel-caption h2,
-        .carousel-caption p {
-            text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.6);
-        }
-
-        /* 画像フィット */
-        .object-fit-cover {
-            object-fit: cover;
-        }
-
-        /* サムネイルバー */
-        .carousel-thumbnails {
-            background: var(--cream);
-            padding: 15px 0;
-            border-top: 2px solid rgba(107, 76, 59, 0.1);
-        }
-
-        .thumbnails-container {
-            display: flex;
-            gap: 12px;
-            justify-content: center;
-            flex-wrap: wrap;
-            max-width: 90%;
-            margin: 0 auto;
-        }
-
-        .thumbnail {
-            width: 80px;
-            height: 80px;
-            object-fit: cover;
-            border: 3px solid transparent;
-            border-radius: 6px;
-            cursor: pointer;
-            transition: all 0.3s ease;
-            opacity: 0.7;
-        }
-
-        .thumbnail:hover {
-            opacity: 1;
-            transform: scale(1.05);
-        }
-
-        .thumbnail.active {
-            border-color: var(--secondary-color);
-            opacity: 1;
-            box-shadow: 0 4px 8px rgba(107, 76, 59, 0.3);
-        }
-
-        /* レスポンシブ対応 */
-        @media (max-width: 768px) {
-            .thumbnail {
-                width: 60px;
-                height: 60px;
-            }
-
-            .thumbnails-container {
-                gap: 8px;
-            }
-        }
-
-        @media (max-width: 480px) {
-            .thumbnail {
-                width: 50px;
-                height: 50px;
-            }
-
-            .thumbnails-container {
-                gap: 6px;
-            }
-
-            .carousel-thumbnails {
-                padding: 10px 0;
-            }
-        }
-    </style>
 
     <script>
         // サムネイルクリック時のメインスライド切り替え
